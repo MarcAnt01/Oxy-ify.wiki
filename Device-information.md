@@ -1,14 +1,18 @@
-This is the list of devices where this module work, let me know in [xda thread](https://forum.xda-developers.com/apps/magisk/oxy-ify-magisk-module-add-oxygen-os-t3888094) or [support group](t.me/oxyify) if yours does or not.
+Every device with AOSP-base Roms is supported by this module.
 
-* OnePlus 3 (SkyDragon OS/ Havoc): everything working except boot animation;
-* Redmi Note 3 Pro (Bootleggers 9.0): everything working except boot animation;
-* Galaxy S5 (AEX 6.2): everything working except boot animation, media viewer and flash are not working in OOS Camera;
-* Zuk Z2 Plus (Resurrection Remix Pie); everything working;
-* Zuk Z2 Pro (AEX 6.2): everything working;
-* Infinix Zero 3 (stock Rom): everything working (Apps can't be installed due to Android version);
-* Xiaomi Mi 3 (Mokee Pie): everything working;
-* Asus Zenfone Max Pro M1 (stock Rom): everything working;
-* Mi Mix3 (latest MIUI): everything working;
-* PocoPhone F1 (latest MIUI/Havoc): everything working except boot animation;
-* Xiaomi Mi5 Plus (AEX 5.8): everything working except boot animation;
-* OnePlus 6 (SyberiaOS): everything working except boot animation.
+**Font and media** will work everywhere.
+In some Roms with Google-sounds as system app you'll have to disable Google Sounds and reboot, otherwise you can't see custom media.
+
+**OnePlus Camera and Weather** will work in every device with at least Android Nougat 7.0. 
+OnePlus Camera compatibility is guaranteed, it should work just on OnePlus devices, it does on some other devices, but usually with bugs or limitations and I can't do anything to fix.
+
+**OnePlus Gallery** will work in every device with Android Oreo 8.1 and Arm64 architecture. On unsupported devices it won't appear in apps list.
+
+**Boot animation** does work just on some devices. I have simply placed in system/media as all Magisk modules do. Here's the list, if it works in your device let me know:
+- Zuk Z2 Plus (Resurrection Remix Pie);
+- Zuk Z2 Pro (AEX Pie);
+- Xiaomi Mi 3 (Mokee Pie);
+- OnePlus 6 (Syberia OS Pie);
+- Xperia XL (LOS 15.1 Pie);
+- Asus Zenfone Max Pro (Havoc OS Pie);
+- Xiaomi Redmi Note 5 (Pixel Experience Pie).
